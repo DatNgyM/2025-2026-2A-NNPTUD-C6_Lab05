@@ -1,0 +1,17 @@
+{
+  "name": "lab05-user-role",
+  "version": "1.0.0",
+  "description": "User and Role API with CRUD and enable/disable",
+  "main": "app.js",
+  "scripts": {
+    "start": "node bin/www.js",
+    "dev": "node --watch bin/www.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0"
+  }
+}
